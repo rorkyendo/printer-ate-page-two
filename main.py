@@ -29,6 +29,7 @@ def main() -> None:
     assert "five minutes" in LINE, "brief: five minutes to deadline"
     assert "I panicked" in LINE, "first-person excuse"
     assert "http" not in LINE and "www." not in LINE, "no links"
+    assert LINE.endswith("ate page two."), "punchline lands last"
     assert LINE.strip(), "entry must not be only whitespace"
     assert 1 <= len(LINE) <= 200, "entry outside 1-200 characters"
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
